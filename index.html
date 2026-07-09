@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Dupe</title>
+    <!--css-->
+    <link rel="stylesheet" href="style.css">
+
+    <!--font awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!--google fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="container">
+        
+        <!--sidebar-->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-brands fa-spotify"></i>
+                <h1>Spotify</h1>
+            </div>
+
+            <div class="nav-menu">
+                <a href="#" class="active"><i class="fas fa-home"></i></a>
+                <a href="#"><i class="fas fa-search"></i>Search</a>
+                <a href="#"><i class="fas fa-book"></i>Your Library</a> 
+            </div>
+
+            <!--Playlists-->
+            <div class="playlists">
+                <p class="playlist-title">YOUR PLAYLISTS</p>
+                <ul>
+                    <li><i class="fas fa-heart" style="color: #1ed760;"></i>Liked Songs</li>
+                    <li><i class="fas fa-music"></i>Daily Mix 1</li>
+                    <li><i class="fas fa-music"></i>Daily Mix 2</li>
+                    <li><i class="fas fa-music"></i>Chill Vibes</li>
+                    <li><i class="fas fa-music"></i>Workout 2025</li>
+                    <li><i class="fas fa-music"></i>Study Session</li>
+                </ul>
+            </div>
+
+            <div class="download-app">
+                <i class="fas fa-download"></i>Install App
+            </div>
+        </aside>    
+
+        <main class="main-content">
+            <!--Top Bar-->
+            <header class="top-bar">
+                <div class="nav-arrows">
+                    <button><i class="fas fa-chevron-left"></i></button>
+                    <button><i class="fas fa-chevron-right"></i></button>
+                </div>
+
+                <div class="user-profile">
+                    <i class="fas fa-bell"></i>
+                    <div class="avatar">JD</div>
+                </div>
+            </header>
+
+            <!--main content area-->
+            <div class="content">
+                <!--Welcome Content-->
+                <section class="welcome">
+                    <h2>Good Morning</h2>
+                    <div class="greeting-cards">
+                        <div class="greeting-card">
+                            <img src="https://picsum.photos/seed/music1/60/60" alt="Liked Songs">
+                            <span>Liked Songs</span>
+                            <i class="fas fa-heart" style="color: #1ed760;"></i>
+                        </div>
+
+                        <div class="greeting-card">
+                            <img src="https://picsum.photos/seed/music2/60/60" alt="Daily Mix 1">
+                            <span>Daily Mix 1</span>
+                        </div>
+
+                        <div class="greeting-card">
+                            <img src="https://picsum.photos/seed/music4/60/60" alt="Chill Vibes">
+                            <span>Chill Vibes</span>
+                        </div>
+
+                        <div class="greeting-card">
+                            <img src="https://picsum.photos/seed/music5/60/60" alt="Workout">
+                            <span>Workout</span>
+                        </div>
+
+                        <div class="greeting-card">
+                            <img src="https://picsum.photos/seed/music6/60/60" alt="Study">
+                            <span>Study Session</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!--Featured Playlists-->
+                <section class="featured">
+                    <div class="section-header">
+                        <h2>Made For You</h2>
+                        <a href="#">See All</a>
+                    </div>
+
+                    <div class="playlist-grid">
+                        <div class="playlist-card">
+                            <div class="card-image">
+                                <img src="https://picsum.photos/seed/playlist1/200/200" alt="Playlist">
+                                <div class="play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <h4>Chill Vibes</h4>
+                            <p>Relaxing beats for your day</p>
+                        </div>
+
+                        <div class="playlist-card">
+                            <div class="card-image">
+                                <img src="https://picsum.photos/seed/playlist2/200/200" alt="Playlist">
+                                <div class="play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <h4>Workout Hits</h4>
+                            <p>High-energy tracks for your workout</p>
+                        </div>
+
+                        <div class="playlist-card">
+                            <div class="card-image">
+                                <img src="https://picsum.photos/seed/playlist3/200/200" alt="Playlist">
+                                <div class="play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <h4>Study Session</h4>
+                            <p>Focus and concentration</p>
+                        </div>
+
+                        <div class="playlist-card">
+                            <div class="card-image">
+                                <img src="https://picsum.photos/seed/playlist4/200/200" alt="Playlist">
+                                <div class="play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <h4>Party Mix</h4>
+                            <p>Get the party started</p>
+                        </div>
+
+                        <div class="playlist-card">
+                            <div class="card-image">
+                                <img src="https://picsum.photos/seed/playlist5/200/200" alt="Playlist">
+                                <div class="play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <h4>Jazz Classics</h4>
+                            <p>Smooth jazz for any mood</p>
+                        </div>
+
+                        <div class="playlist-card">
+                            <div class="card-image">
+                                <img src="https://picsum.photos/seed/playlist6/200/200" alt="Playlist">
+                                <div class="play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <h4>Indie Hits</h4>
+                            <p>Best of indie music</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recently Played -->
+                <section class="recently-played">
+                    <div class="section-header">
+                        <h2>Recently Played</h2>
+                    </div>
+                    <div class="playlist-grid">
+                        <div class="playlist-card small">
+                            <div class="card-image">
+                                <img src="https://picsum.photos/seed/recent1/200/200" alt="Recent">
+                            </div>
+                            <h4>Yesterday's Hits</h4>
+                        </div>
+                        <div class="playlist-card small">
+                            <div class="card-image">
+                                <img src="https://picsum.photos/seed/recent2/200/200" alt="Recent">
+                            </div>
+                            <h4>Morning Playlist</h4>
+                        </div>
+                        <div class="playlist-card small">
+                            <div class="card-image">
+                                <img src="https://picsum.photos/seed/recent3/200/200" alt="Recent">
+                            </div>
+                            <h4>Evening Chill</h4>
+                        </div>
+                        <div class="playlist-card small">
+                            <div class="card-image">
+                                <img src="https://picsum.photos/seed/recent4/200/200" alt="Recent">
+                            </div>
+                            <h4>Weekend Vibes</h4>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!--NOW PLAYING BAR, WHICH IS FIXED-->
+    <footer class="now-playing">
+        <!--song info-->
+        <div class="song-info">
+            <img src="https://picsum.photos/seed/current/60/60" alt="Current Song">
+            <div>
+                <p class="song-title">Blinding Lights</p>
+                <p class="song-title">The Weeknd</p>
+            </div>
+            <i class="far fa-heart"></i>
+        </div>
+
+        <!--player controls-->
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button id="shuffleBtn"><i class="fas fa-random"></i></button>
+                <button id="prevBtn"><i class="fas fa-step-backward"></i></button>
+                <button id="playBtn"><i class="fas fa-play-circle"></i></button>
+                <button id="nextBtn"><i class="fas fa-step-forward"></i></button>
+                <button id="repeatBtn"><i class="fas fa-redo-alt"></i></button>
+            </div>
+
+            <div class="progress-bar">
+                <span class="time" id="currentTime">0:00</span>
+                <input type="range" id="progress" value="0" min="0" max="100">
+                <span class="time" id="duration">3:20</span>
+            </div>
+        </div>
+
+        <!--volume controls-->
+        <div class="volume-controls">
+            <i class="fas fa-volume-up"></i>
+            <input type="range" id="volume" value="70" min="0" max="100">
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
